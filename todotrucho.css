@@ -1,0 +1,208 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Comic Sans MS', 'Arial Black', sans-serif;
+}
+
+body {
+    background-color: #0f0f1a;
+    color: #00ffcc;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+/* Header trucho/neón de barrio */
+header {
+    background: linear-gradient(180deg, #ff0055 0%, #660033 100%);
+    padding: 15px;
+    border-bottom: 4px dashed #ffff00;
+}
+
+.top-nav a {
+    color: #ffff00;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+    background-color: #000;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #ffff00;
+}
+
+.top-nav a:hover {
+    background-color: #ffff00;
+    color: #000;
+}
+
+.logo {
+    font-size: 2.5rem;
+    color: #ffff00;
+    text-shadow: 3px 3px 0px #ff0000;
+    margin-top: 10px;
+}
+
+.sub-logo {
+    color: #ffffff;
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+/* Buscador */
+.hero {
+    margin: 20px auto;
+    padding: 15px;
+}
+
+.search-box-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+#searchInput {
+    width: 70%;
+    max-width: 350px;
+    padding: 12px;
+    font-size: 1.1rem;
+    border: 3px solid #00ffcc;
+    border-radius: 25px;
+    background-color: #000;
+    color: #fff;
+    outline: none;
+    box-shadow: 0 0 10px #00ffcc;
+}
+
+#searchInput:focus {
+    border-color: #ffff00;
+    box-shadow: 0 0 15px #ffff00;
+}
+
+#searchBtn {
+    padding: 10px 15px;
+    font-size: 1.2rem;
+    background-color: #ffff00;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 50%;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+#searchBtn:hover {
+    transform: scale(1.1);
+    background-color: #00ffcc;
+}
+
+/* Indicador de Carga */
+#loadingMsg {
+    display: none;
+    color: #ffff00;
+    font-size: 1.2rem;
+    margin-top: 15px;
+    animation: blink 0.8s infinite alternate;
+}
+
+@keyframes blink {
+    from { opacity: 1; }
+    to { opacity: 0.3; }
+}
+
+/* Secciones de Contenido */
+.content-section {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+h2 {
+    color: #ffffff;
+    text-shadow: 2px 2px #ff0055;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+/* Grilla de Tarjetas */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #1a1a2e;
+    border: 2px solid #ff0055;
+    border-radius: 8px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff0055;
+}
+
+.card h3 {
+    font-size: 1rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.card a {
+    display: block;
+    background-color: #ffff00;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 5px;
+    border: 2px solid #000;
+}
+
+.card a:hover {
+    background-color: #00ffcc;
+    box-shadow: 0 0 5px #00ffcc;
+}
+
+/* Estilo para las cards de TV */
+.tv-card {
+    border-color: #00ffcc;
+}
+
+.tv-card a {
+    background-color: #ff0055;
+    color: #fff;
+}
+
+.tv-card a:hover {
+    background-color: #ffff00;
+    color: #000;
+}
+
+/* Pie de página */
+footer {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #05050a;
+    border-top: 2px solid #333;
+    color: #888;
+}
+
+.actua {
+    background-color: #1a1a2e;
+    border: 2px dashed #00ffcc;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+marquee {
+    background-color: #1a1a2e;
+    color: #ffff00;
+    padding: 4px;
+}
